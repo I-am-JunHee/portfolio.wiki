@@ -5,7 +5,7 @@
 `**POST** / 서버주소 / members /
 * Request
    {
-      "id" : string</br>
+      <br>"id" : string</br>
       "password" : string </br>
       "name" : string </br>
       "sex" : string </br>
