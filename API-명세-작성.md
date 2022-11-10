@@ -3,14 +3,14 @@
 ### 사용자는 회원 등록(회원가입)한다.</br>
 계정을 만드는 상황
 `**POST** / 서버주소 / members /
-* Request
+* Request<br>
    {
-      <br>"id" : string</br>
-      "password" : string </br>
-      "name" : string </br>
-      "sex" : string </br>
-      "phone_number" : string</br>
-   }
+      <br>"id" : string
+      <br>"password" : string 
+      <br>"name" : string 
+      <br>"sex" : string 
+      <br>"phone_number" : string<br>
+   }<br>
 * Response
    {
       "code" : 200, 
