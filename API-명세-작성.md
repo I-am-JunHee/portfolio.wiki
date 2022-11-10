@@ -150,7 +150,170 @@
 
 
 
+
+
+
+3)결제시스템
+-----------
+### 사용자는 결제정보를 등록한다. 
+결제를 하기 위한 정보를 입력하는 상황 (ex : 카드결제 카드번호 등록)
+
+**POST** / 서버주소 / payments / {userID} <br>
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+      "card_number" : string <br>  
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+   } <br>
+
+
+### 사용자는 결제정보를 수정한다.
+결제를 하기 위한 정보를 수정하는 상황 
+
+**PATCH** / 서버주소 / payments / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+      "card_number" : string <br>  
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+      "card_number" : string <br>  
+   } <br>
+
+### 사용자는 결제정보를 삭제한다.
+결제를 하기 위한 결제정보 전체를 삭제한다. 
+
+**DELETE** / 서버주소 / payments / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+   } <br>
+
+### 사용자는 결제정보를 조회한다.
+지금까지 어떤 상품을 샀고, 얼마를 썼는지 조회한다. 
+
+**GET** / 서버주소 / payments / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+      "payment_cnt" : integer <br> 
+      "payment_price" : string
+   } <br>
+
+4)할인시스템
+-----------
+
+### 사용자는 할인을 등록한다.
+할인 쿠폰이 있는경우 사용자가 쿠폰번호를 입력하려는 상황 
+
+**POST** / 서버주소 / discounts / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+      "number" : integer <br> 
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+   } <br>
+
+### 사용자는 할인을 수정한다. 
+할인 쿠폰이 있어서 등록을 하려고 하는데 잘못 등록을 했을 경우 이를 수정한다. 
+
+**PATCH** / 서버주소 / discounts / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "name" : string <br>
+      "number" : integer <br> 
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+   } <br>
  
+### 사용자는 할인을 삭제한다. 
+할인 쿠폰이 있어서 할인을 하려고 했는데 할인은 안할라고 마음먹고 할인 쿠폰 적용을 철회하는 상황(페이지 뒤로가기 하고 싶은 상황) 
+
+**DELETE** / 서버주소 / discounts / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+   } <br>
+ 
+### 사용자는 할인을 조회한다.  
+지금 내가 적용할 수 있는 할인 쿠폰이 어떤 것이 있는지 찾아보려는 상황 
+
+**GET** / 서버주소 / discounts / {userID}
+* Request <br>
+   { <br>
+      "id" : string <br>
+      "password" : string <br>
+      "content" : string <br>
+   } <br>
+* Response <br>
+   { <br>
+      "code" : 200, <br>
+      "message" : "Success" <br>
+      "id" : string <br>
+      "password" : string <br>
+      "content" : string <br>
+   } <br>
+
+
+
+
+
+
+
+
+
+
+
+ 
+
 
  
 
