@@ -5,11 +5,11 @@
 `**POST** / 서버주소 / members /
 * Request
    {
-      "id" : string
-      "password" : string 
-      "name" : string 
-      "sex" : string 
-      "phone_number" : string
+      "id" : string</br>
+      "password" : string </br>
+      "name" : string </br>
+      "sex" : string </br>
+      "phone_number" : string</br>
    }
 * Response
    {
